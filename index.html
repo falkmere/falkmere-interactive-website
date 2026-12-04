@@ -1,181 +1,334 @@
-<!DOCTYPE HTML>
-<!--
-	Stellar by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Falkmere Interactive</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-  		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- 		<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Falkmere Interactive</title>
+	<meta name="description" content="Falkmere Interactive is an independent games studio dedicated to creating bold, immersive experiences that reach beyond the stars.">
+	<meta name="theme-color" content="#141414">
+	<meta property="og:title" content="Falkmere Interactive">
+	<meta property="og:description" content="We build worlds to explore.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://falkmere.com/">
+	<meta property="og:image" content="https://falkmere.com/images/og-cover.jpg">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Saira+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/site.css">
+	<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+	<canvas id="stars" aria-hidden="true"></canvas>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+	<!-- Header -->
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="index.html" aria-label="Falkmere Interactive, home">
+				<svg class="brand-mark" viewBox="12 6 47 54" aria-hidden="true" focusable="false">
+					<path d="M14 8H56L45 20H26V27H43L32 39H26L14 58Z" fill="#e7f2f5"/>
+					<path d="M48 27H57L46 39H37Z" fill="#ec5a5a"/>
+				</svg>
+				<svg class="brand-word" viewBox="-2 -2 167 24" aria-hidden="true" focusable="false">
+					<path d="M0 20V0H13M0 10H9.5M21 20L28 0L35 20M43 0V20H55M63 0V20M76 0L64 10L76 20M84 20V0L92 11L100 0V20M121 0H108V20H121M108 10H117.5M129 20V0H138.5L142 3.5V7.5L138.5 11H129M136.5 11L142 20M163 0H150V20H163M150 10H159.5" fill="none" stroke="#e7f2f5" stroke-width="3.4" stroke-linejoin="bevel"/>
+				</svg>
+			</a>
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+				<span class="sr-only">Menu</span><span></span><span></span>
+			</button>
+			<nav class="site-nav" id="site-nav" aria-label="Primary">
+				<a href="#intro">Creative Worlds</a>
+				<a href="#first">Teams That Create</a>
+				<a href="#second">Launching the Future</a>
+				<a href="#cta" class="nav-cta">Join the Mission</a>
+			</nav>
+		</div>
+	</header>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<!--<span class="logo"><img src="images/logo.svg" alt="" /></span>-->
-						<h1>Falkmere Interactive</h1>
+	<main id="main">
+
+		<!-- Introduction -->
+		<section id="intro" class="hero">
+			<div class="wrap hero-inner">
+				<div class="hero-text">
+					<h1 class="display reveal" style="--d:.05s">We Build Worlds to Explore</h1>
+					<p class="lead reveal" style="--d:.12s">At Falkmere, imagination has no limits.</p>
+					<p class="copy reveal" style="--d:.18s">From concept sketches to full universes, every idea is a valuable asset, nurtured, refined, and protected until it reaches players. Behind every game is an archive of intellectual property, design choices, and creative secrets. Safeguarding them is part of how we keep our stories safe until the world is ready.</p>
+					<div class="actions reveal" style="--d:.24s">
+						<a href="generic.html" class="btn btn-primary">Learn More</a>
+					</div>
+				</div>
+
+				<svg class="hero-art" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+					<defs>
+						<radialGradient id="planet-fill" cx="32%" cy="28%" r="85%">
+							<stop offset="0" stop-color="#4a5571"/>
+							<stop offset="0.42" stop-color="#242834"/>
+							<stop offset="1" stop-color="#0f0f11"/>
+						</radialGradient>
+						<linearGradient id="wire-fade" x1="0" y1="0" x2="1" y2="0.35">
+							<stop offset="0.2" stop-color="#fff" stop-opacity="0"/>
+							<stop offset="0.82" stop-color="#fff" stop-opacity="1"/>
+						</linearGradient>
+						<mask id="wire-mask"><rect x="120" y="120" width="400" height="400" fill="url(#wire-fade)"/></mask>
+						<clipPath id="planet-clip"><circle cx="320" cy="320" r="190"/></clipPath>
+						<clipPath id="front-half"><rect x="-60" y="320" width="760" height="380"/></clipPath>
+						<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+						<path id="orbit" d="M30 320A290 70 0 0 1 610 320A290 70 0 0 1 30 320Z"/>
+					</defs>
+
+					<!-- rings and moon, far side -->
+					<g transform="rotate(-18 320 320)" fill="none">
+						<path d="M4 320A316 78 0 0 1 636 320" stroke="#e7f2f5" stroke-opacity="0.1"/>
+						<path d="M30 320A290 70 0 0 1 610 320" stroke="#e7f2f5" stroke-opacity="0.3" stroke-width="1.5"/>
+						<path d="M70 320A250 58 0 0 1 570 320" stroke="#ec5a5a" stroke-opacity="0.5" stroke-dasharray="2 7"/>
+						<circle r="6" fill="#e7f2f5">
+							<animateMotion dur="56s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+						</circle>
+					</g>
+
+					<!-- the world -->
+					<circle cx="304" cy="302" r="192" fill="#ec5a5a" opacity="0.5" filter="url(#soft)"/>
+					<circle cx="320" cy="320" r="190" fill="url(#planet-fill)"/>
+					<path d="M149 403A190 190 0 0 1 403 149" fill="none" stroke="#ec5a5a" stroke-opacity="0.85" stroke-width="1.5"/>
+
+					<!-- still being built: wireframe on the night side -->
+					<g clip-path="url(#planet-clip)">
+						<g mask="url(#wire-mask)">
+							<g transform="rotate(-18 320 320)" fill="none" stroke="#4ce0d2" stroke-opacity="0.5">
+								<ellipse cx="320" cy="320" rx="49" ry="190"/>
+								<ellipse cx="320" cy="320" rx="95" ry="190"/>
+								<ellipse cx="320" cy="320" rx="134" ry="190"/>
+								<ellipse cx="320" cy="320" rx="165" ry="190"/>
+								<ellipse cx="320" cy="320" rx="184" ry="190"/>
+								<path d="M320 120V520M120 320H520M120 271H520M120 369H520M120 225H520M120 415H520M120 186H520M120 454H520M120 155H520M120 485H520"/>
+							</g>
+						</g>
+					</g>
+
+					<!-- rings and moon, near side -->
+					<g transform="rotate(-18 320 320)" fill="none">
+						<path d="M4 320A316 78 0 0 0 636 320" stroke="#e7f2f5" stroke-opacity="0.16"/>
+						<path d="M30 320A290 70 0 0 0 610 320" stroke="#e7f2f5" stroke-opacity="0.6" stroke-width="1.5"/>
+						<path d="M70 320A250 58 0 0 0 570 320" stroke="#ec5a5a" stroke-opacity="0.9" stroke-dasharray="2 7"/>
+						<g clip-path="url(#front-half)">
+							<circle r="6" fill="#e7f2f5">
+								<animateMotion dur="56s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
+							</circle>
+						</g>
+					</g>
+
+				</svg>
+			</div>
+		</section>
+
+		<!-- First Section -->
+		<section id="first" class="section">
+			<div class="wrap">
+				<header class="section-head reveal">
+					<h2 class="display">Great Games Start with Great Teams</h2>
+				</header>
+
+				<ul class="teams">
+					<li class="team reveal">
+						<svg class="team-art" viewBox="0 0 400 260" aria-hidden="true" focusable="false">
+							<rect width="400" height="260" fill="#15161a"/>
+							<rect x="28" y="26" width="344" height="188" fill="none" stroke="#e7f2f5" stroke-opacity="0.14"/>
+							<circle cx="270" cy="116" r="62" fill="#282e3f"/>
+							<path d="M270 54a62 62 0 0 0 0 124a94 94 0 0 1 0-124z" fill="#3a4259"/>
+							<path d="M180 152C214 98 304 72 356 88" fill="none" stroke="#ec5a5a" stroke-width="2"/>
+							<path d="M58 182C104 70 170 206 226 96" fill="none" stroke="#e7f2f5" stroke-width="2"/>
+							<path d="M58 182L104 70M226 96L170 206" stroke="#4ce0d2" stroke-opacity="0.75"/>
+							<circle cx="104" cy="70" r="4" fill="#15161a" stroke="#4ce0d2" stroke-width="1.5"/>
+							<circle cx="170" cy="206" r="4" fill="#15161a" stroke="#4ce0d2" stroke-width="1.5"/>
+							<rect x="53" y="177" width="10" height="10" fill="#e7f2f5"/>
+							<rect x="221" y="91" width="10" height="10" fill="#ec5a5a"/>
+							<g transform="translate(28 230)">
+								<rect width="22" height="12" fill="#ec5a5a"/>
+								<rect x="28" width="22" height="12" fill="#4ce0d2"/>
+								<rect x="56" width="22" height="12" fill="#3a4259"/>
+								<rect x="84" width="22" height="12" fill="#e7f2f5"/>
+							</g>
+						</svg>
+						<div class="team-body">
+							<h3>Art &amp; Design</h3>
+							<p>From sketch to screen, every asset is unique, and every file worth protecting.</p>
+						</div>
+					</li>
+
+					<li class="team reveal" style="--d:.1s">
+						<svg class="team-art" viewBox="0 0 400 260" aria-hidden="true" focusable="false">
+							<rect width="400" height="260" fill="#15161a"/>
+							<rect width="400" height="34" fill="#1f2128"/>
+							<circle cx="20" cy="17" r="4" fill="#ec5a5a"/>
+							<circle cx="34" cy="17" r="4" fill="#3a4259"/>
+							<circle cx="48" cy="17" r="4" fill="#3a4259"/>
+							<g>
+								<rect x="48" y="58" width="44" height="8" rx="4" fill="#ec5a5a"/>
+								<rect x="100" y="58" width="86" height="8" rx="4" fill="#e7f2f5" fill-opacity="0.8"/>
+								<rect x="66" y="82" width="58" height="8" rx="4" fill="#4ce0d2"/>
+								<rect x="132" y="82" width="112" height="8" rx="4" fill="#e7f2f5" fill-opacity="0.8"/>
+								<rect x="252" y="82" width="36" height="8" rx="4" fill="#3a4259"/>
+								<rect x="66" y="106" width="34" height="8" rx="4" fill="#4ce0d2"/>
+								<rect x="108" y="106" width="70" height="8" rx="4" fill="#e7f2f5" fill-opacity="0.8"/>
+								<rect x="84" y="130" width="124" height="8" rx="4" fill="#e7f2f5" fill-opacity="0.8"/>
+								<rect x="216" y="130" width="28" height="8" rx="4" fill="#ec5a5a"/>
+								<rect class="cursor-blink" x="252" y="126" width="8" height="16" fill="#4ce0d2"/>
+								<rect x="84" y="154" width="150" height="8" rx="4" fill="#3a4259"/>
+								<rect x="66" y="178" width="50" height="8" rx="4" fill="#4ce0d2"/>
+								<rect x="48" y="202" width="22" height="8" rx="4" fill="#e7f2f5" fill-opacity="0.8"/>
+							</g>
+							<g>
+								<rect x="340" y="204" width="36" height="34" fill="#4ce0d2" fill-opacity="0.08" stroke="#4ce0d2" stroke-opacity="0.55"/>
+								<rect x="352" y="219" width="12" height="10" fill="#4ce0d2"/>
+								<path d="M354.5 219v-3a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="#4ce0d2" stroke-width="1.6"/>
+							</g>
+						</svg>
+						<div class="team-body">
+							<h3>Code &amp; Engineering</h3>
+							<p>Millions of lines of code power our worlds. Secure access keeps them safe.</p>
+						</div>
+					</li>
+
+					<li class="team reveal" style="--d:.2s">
+						<svg class="team-art" viewBox="0 0 400 260" aria-hidden="true" focusable="false">
+							<rect width="400" height="260" fill="#15161a"/>
+							<g fill="none" stroke="#3a4259" stroke-width="1.5">
+								<path d="M90 130C110 130 108 189 128 189"/>
+								<path d="M194 71C216 71 216 39 238 39"/>
+								<path d="M194 189H238"/>
+								<path d="M304 189C316 189 310 130 322 130"/>
+							</g>
+							<g fill="none" stroke="#ec5a5a" stroke-width="2">
+								<path d="M90 130C110 130 108 71 128 71"/>
+								<path d="M194 71C216 71 216 115 238 115"/>
+								<path d="M304 115C314 115 312 130 322 130"/>
+							</g>
+							<g fill="#1f2128" stroke="#3a4259">
+								<rect x="128" y="174" width="66" height="30"/>
+								<rect x="238" y="24" width="66" height="30" stroke-dasharray="3 4"/>
+								<rect x="238" y="174" width="66" height="30"/>
+							</g>
+							<g fill="#1f2128" stroke="#ec5a5a" stroke-width="1.5">
+								<rect x="24" y="115" width="66" height="30"/>
+								<rect x="128" y="56" width="66" height="30"/>
+								<rect x="238" y="100" width="66" height="30"/>
+								<rect x="322" y="115" width="54" height="30" fill="#ec5a5a"/>
+							</g>
+							<g fill="#e7f2f5" fill-opacity="0.75">
+								<rect x="34" y="125" width="34" height="4"/><rect x="34" y="133" width="22" height="4"/>
+								<rect x="138" y="66" width="34" height="4"/><rect x="138" y="74" width="22" height="4"/>
+								<rect x="248" y="110" width="34" height="4"/><rect x="248" y="118" width="22" height="4"/>
+							</g>
+							<g fill="#5d6272">
+								<rect x="138" y="184" width="34" height="4"/><rect x="138" y="192" width="22" height="4"/>
+								<rect x="248" y="34" width="34" height="4"/><rect x="248" y="42" width="22" height="4"/>
+								<rect x="248" y="184" width="34" height="4"/><rect x="248" y="192" width="22" height="4"/>
+							</g>
+							<g fill="#141414">
+								<rect x="332" y="125" width="30" height="4"/><rect x="332" y="133" width="18" height="4"/>
+							</g>
+						</svg>
+						<div class="team-body">
+							<h3>Narrative &amp; Storytelling</h3>
+							<p>Our stories rely on trust, from the characters we create to the teams who craft them.</p>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Second Section -->
+		<section id="second" class="section">
+			<div class="wrap">
+				<div class="launch-head">
+					<header class="section-head reveal">
+						<h2 class="display">Every Launch is a Leap</h2>
+						<p class="copy">Launching Worlds is more than a release. It’s the moment imagination becomes reality. Every milestone carries years of creativity, collaboration, and precision to deliver unforgettable adventures.</p>
 					</header>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul>
-							<li><a href="#intro" class="active">Creative Worlds</a></li>
-							<li><a href="#first">Teams That Create</a></li>
-							<li><a href="#second">Launching the Future</a></li>
-							<li><a href="#cta">Join the Mission</a></li>
-						</ul>
-					</nav>
+					<svg class="trajectory reveal" style="--d:.15s" viewBox="0 -14 470 222" aria-hidden="true" focusable="false">
+						<path d="M6 190C150 186 330 150 430 30" fill="none" stroke="#e7f2f5" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 8"/>
+						<circle cx="6" cy="190" r="12" fill="#ec5a5a" fill-opacity="0.18"/>
+						<circle cx="6" cy="190" r="4" fill="#ec5a5a"/>
+						<g transform="translate(421 -10) scale(0.62)">
+							<path d="M14 8H56L45 20H26V27H43L32 39H26L14 58Z" fill="#e7f2f5"/>
+							<path d="M48 27H57L46 39H37Z" fill="#ec5a5a"/>
+						</g>
+					</svg>
+				</div>
 
-				<!-- Main -->
-					<div id="main">
+				<ul class="stats reveal">
+					<li class="stat"><strong data-count="11">11</strong><span>Projects</span></li>
+					<li class="stat"><strong data-count="4800">4,800</strong><span>Servers</span></li>
+					<li class="stat"><strong data-count="1200000">1,200,000</strong><span>Players</span></li>
+					<li class="stat"><strong data-count="75">75</strong><span>Worlds</span></li>
+					<li class="stat"><strong data-count="1600">1,600</strong><span>Missions</span></li>
+				</ul>
 
-						<!-- Introduction -->
-							<section id="intro" class="main">
-								<div class="spotlight">
-									<div class="content">
-										<header class="major">
-											<h2>We Build Worlds to Explore</h2>
-										</header>
-										<p>At Falkmere, imagination has no limits. From concept sketches to full universes, every idea is a valuable asset — nurtured, refined, and protected until it reaches players. Behind every game is an archive of intellectual property, design choices, and creative secrets. Safeguarding them is part of how we keep our stories safe until the world is ready.</p>
-										<ul class="actions">
-											<li><a href="generic.html" class="button">Learn More</a></li>
-										</ul>
-									</div>
-									<span class="image"><img src="images/pic01.png" alt="" /></span>
-								</div>
-							</section>
-
-						<!-- First Section -->
-							<section id="first" class="main special">
-								<header class="major">
-									<h2>Great Games Start with Great Teams</h2>
-								</header>
-								<ul class="features">
-									<li>
-										<span class="image"><img src="images/art.png" alt="Art & Design" /></span>
-										<h3>Art & Design</h3>
-										<p>From sketch to screen, every asset is unique — and every file worth protecting.</p>
-									</li>
-									<li>
-										<span class="image"><img src="images/code.png" alt="Code & Engineering" /></span>
-										<h3>Code & Engineering</h3>
-										<p>Millions of lines of code power our worlds. Secure access keeps them safe.</p>
-									</li>
-									<li>
-										<span class="image"><img src="images/story.png" alt="Narrative & Storytelling" /></span>
-										<h3>Narrative & Storytelling</h3>
-										<p>Our stories rely on trust — from the characters we create to the teams who craft them.</p>
-									</li>
-								</ul>
-								<footer class="major">
-									<ul class="actions special">
-										<li><a href="generic.html" class="button">Learn More</a></li>
-									</ul>
-								</footer>
-							</section>
-
-						<!-- Second Section -->
-							<section id="second" class="main special">
-								<header class="major">
-									<h2>Every Launch is a Leap</h2>
-									<p>Launching Worlds is more than a release — it’s the moment imagination becomes reality. Every milestone carries years of creativity, collaboration, and precision to deliver unforgettable adventures.</p>
-								</header>
-								<ul class="statistics">
-									<li class="style1">
-										<span class="icon solid fa-code-branch"></span>
-										<strong>11</strong> Projects
-									</li>
-									<li class="style2">
-										<span class="icon solid fa-signal"></span>
-										<strong>4,800</strong> Servers
-									</li>
-									<li class="style3">
-										<span class="icon solid fa-laptop"></span>
-										<strong>1,200,000</strong> Players
-									</li>
-									<li class="style4">
-										<span class="icon fa-folder-open"></span>
-										<strong>75</strong> Worlds
-									</li>
-									<li class="style5">
-										<span class="icon fa-gem"></span>
-										<strong>1,600</strong> Missions
-									</li>
-								</ul>
-								<p class="content">From first line of code to global release, our launches are more than games — they’re shared journeys. Every milestone requires precision, discipline, and secure operations. One wrong move can jeopardize years of effort. That’s why integrity, resilience, and preparedness are central to how we work.</p>
-								<footer class="major">
-									<ul class="actions special">
-										<li><a href="generic.html" class="button">Learn More</a></li>
-									</ul>
-								</footer>
-							</section>
-
-						<!-- Get Started -->
-							<section id="cta" class="main special">
-								<header class="major">
-									<h2>Join the Mission</h2>
-									<p>Falkmere is more than a studio — it’s a mission. We invite you to step into our worlds, explore what’s possible, and help us safeguard the future of gaming.</p>
-								</header>
-								<footer class="major">
-									<ul class="actions special">
-										<li><a href="generic.html" class="button primary">Join Us</a></li>
-										<li><a href="generic.html" class="button">Learn More</a></li>
-									</ul>
-								</footer>
-							</section>
-
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-							<h2>About Falkmere Interactive</h2>
-							<p>Falkmere Interactive is an independent games studio dedicated to creating bold, immersive experiences that reach beyond the stars.</p><p>Our mission is simple: to craft worlds that players can truly lose themselves in — from vast interstellar journeys to stories written in the smallest details.</p>
-							<ul class="actions">
-								<li><a href="generic.html" class="button">Learn More</a></li>
-							</ul>
-						</section>
-						<section>
-							<h2>Contact</h2>
-							<dl class="alt">
-								<dt>Address</dt>
-								<dd>123 Falkmere Street &bull; London, EC1A 1AA &bull; England</dd>
-								<dt>Phone</dt>
-								<dd>(+44) 01632 960123</dd>
-								<dt>Email</dt>
-								<dd><a href="#">contact@falkmere.com</a></dd>
-							</dl>
-							<ul class="icons">
-								<li><a href="#" class="icon brands fa-twitter alt"><span class="label">Twitter</span></a></li>
-								<li><a href="#" class="icon brands fa-facebook-f alt"><span class="label">Facebook</span></a></li>
-								<li><a href="#" class="icon brands fa-instagram alt"><span class="label">Instagram</span></a></li>
-								<li><a href="#" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
-								<li><a href="#" class="icon brands fa-dribbble alt"><span class="label">Dribbble</span></a></li>
-							</ul>
-						</section>
-						<p class="copyright">&copy; Forscie Limited. Design: <a href="https://html5up.net">HTML5 UP</a>.<br>Falkmere Interactive is a fictional company made by Forscie for academic purposes</p>
-					</footer>
-
+				<p class="launch-note reveal">From first line of code to global release, our launches are more than games. They’re shared journeys. Every milestone requires precision, discipline, and secure operations. One wrong move can jeopardize years of effort. That’s why integrity, resilience, and preparedness are central to how we work.</p>
 			</div>
+		</section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+		<!-- Get Started -->
+		<section id="cta" class="section">
+			<div class="wrap">
+				<div class="cta-panel reveal">
+					<svg class="cta-mark" viewBox="12 6 47 54" aria-hidden="true" focusable="false">
+						<path d="M14 8H56L45 20H26V27H43L32 39H26L14 58Z" fill="#e7f2f5" fill-opacity="0.07"/>
+						<path d="M48 27H57L46 39H37Z" fill="#ec5a5a" fill-opacity="0.55"/>
+					</svg>
+					<h2 class="display">Join the Mission</h2>
+					<p class="copy">Falkmere is more than a studio. It’s a mission. We invite you to step into our worlds, explore what’s possible, and help us safeguard the future of gaming.</p>
+					<div class="actions">
+						<a href="generic.html" class="btn btn-primary">Join Us</a>
+						<a href="generic.html" class="btn">Learn More</a>
+					</div>
+				</div>
+			</div>
+		</section>
 
-	</body>
+	</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="wrap">
+			<div class="footer-grid">
+				<section>
+					<h2>About Falkmere Interactive</h2>
+					<p>Falkmere Interactive is an independent games studio dedicated to creating bold, immersive experiences that reach beyond the stars.</p>
+					<p>Our mission is simple: to craft worlds that players can truly lose themselves in, from vast interstellar journeys to stories written in the smallest details.</p>
+					<div class="actions">
+						<a href="generic.html" class="btn">Learn More</a>
+					</div>
+				</section>
+				<section>
+					<h2>Contact</h2>
+					<dl class="contact">
+						<dt>Address</dt>
+						<dd>123 Falkmere Street, London, EC1A 1AA, England</dd>
+						<dt>Phone</dt>
+						<dd>(+44) 01632 960123</dd>
+						<dt>Email</dt>
+						<dd><a href="mailto:contact@falkmere.com">contact@falkmere.com</a></dd>
+					</dl>
+					<ul class="social" aria-label="Social media">
+						<li><a href="#">Twitter</a></li>
+						<li><a href="#">Facebook</a></li>
+						<li><a href="#">Instagram</a></li>
+						<li><a href="#">GitHub</a></li>
+						<li><a href="#">Dribbble</a></li>
+					</ul>
+				</section>
+			</div>
+			<div class="footer-base">
+				<img src="images/falkmere-logo.svg" alt="Falkmere Interactive" width="292" height="66">
+				<p>&copy; Forscie Limited.<br>Falkmere Interactive is a fictional company made by Forscie for academic purposes</p>
+			</div>
+		</div>
+	</footer>
+
+	<script src="js/site.js"></script>
+</body>
 </html>
